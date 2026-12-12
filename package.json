@@ -180,7 +180,7 @@
     "esbuild": "^0.17.5",
     "firebase-tools": "^13.6.0",
     "fs-extra": "^9.0.1",
-    "glob": "^7.2.0",
+    "glob": "^14.0.6",
     "google-protobuf": "3.21.2",
     "grpc-tools": "1.12.4",
     "grpc-web": "1.4.2",
